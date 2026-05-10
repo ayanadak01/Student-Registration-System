@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f093fb, #f5576c, #ffd86f, #a8e063, #4facfe);
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2rem;
+    color: #333;
+}
+
+header p {
+    color: #555;
+    margin-top: 5px;
+    font-size: 1rem;
+}
+
+main {
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.form-section {
+    flex: 1;
+    min-width: 300px;
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.form-section h2 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 1.3rem;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #444;
+    font-size: 0.95rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #4facfe;
+}
+
+#submitBtn {
+    background-color: #5b86e5;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 5px;
+}
+
+#submitBtn:hover {
+    background-color: #4a75d4;
+}
+
+.table-section {
+    flex: 1.5;
+    min-width: 300px;
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.table-section h2 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 1.3rem;
+}
+
+#tableContainer {
+    max-height: 400px;
+    overflow-y: auto;
+    border-radius: 5px;
+}
+
+#studentTable {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.5);
+}
+
+#studentTable thead {
+    position: sticky;
+    top: 0;
+}
+
+#studentTable th {
+    background-color: #5b86e5;
+    color: white;
+    padding: 10px 8px;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+#studentTable td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    font-size: 0.9rem;
+    word-break: break-word;
+}
+
+#studentTable tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.edit-btn, .delete-btn {
+    padding: 5px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    margin-right: 5px;
+}
+
+.edit-btn {
+    background-color: #f0ad4e;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #e09a3a;
+}
+
+.delete-btn {
+    background-color: #d9534f;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #c94440;
+}
+
+@media (max-width: 1024px) {
+    main {
+        flex-direction: column;
+    }
+
+    header h1 {
+        font-size: 1.7rem;
+    }
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 1.4rem;
+    }
+
+    header p {
+        font-size: 0.9rem;
+    }
+
+    .form-section, .table-section {
+        min-width: auto;
+        padding: 15px;
+    }
+
+    #studentTable th, #studentTable td {
+        padding: 6px 4px;
+        font-size: 0.8rem;
+    }
+
+    .edit-btn, .delete-btn {
+        padding: 4px 8px;
+        font-size: 0.75rem;
+    }
+}
